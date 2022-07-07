@@ -29,3 +29,6 @@
 ![Metro Theme Thumbnail 3](https://user-images.githubusercontent.com/4341881/177691338-82039962-61a9-4b4a-a366-5ae90d932c2f.png)
 
 ![Metro Theme Thumbnail 4](https://user-images.githubusercontent.com/4341881/177691339-a91d58bf-dc01-4f1e-b35f-7478b4dafe61.png)
+
+<img width="1257" alt="HA Metrology - Fluent Orange Dark" src="https://user-images.githubusercontent.com/4341881/177698757-b9bffe0e-e9cc-4fb3-8dca-1d07936ec2f7.png">
+<img width="1257" alt="HA Metrology - Metro Orange Dark" src="https://user-images.githubusercontent.com/4341881/177698759-1770e1a0-eff4-4f3a-aee3-4643733c450c.png">
