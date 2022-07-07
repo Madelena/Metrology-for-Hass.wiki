@@ -1,3 +1,5 @@
+![HA Metrology - Collage v1 5](https://user-images.githubusercontent.com/4341881/177700070-4b96ae79-a9d4-49fd-b373-9afc4b69415d.png)
+
 <img width="1257" alt="HA Metrology - Color Themes - Blue (Dark)" src="https://user-images.githubusercontent.com/4341881/177691302-43771ae0-4ca2-4147-8df8-844f884caddb.png">
 <img width="1257" alt="HA Metrology - Color Themes - Blue (Light)" src="https://user-images.githubusercontent.com/4341881/177691303-925e09ef-36df-46cc-9adb-947498371356.png">
 <img width="1257" alt="HA Metrology - Color Themes - Green (Dark)" src="https://user-images.githubusercontent.com/4341881/177691307-5c214876-20e7-4126-92a9-d919ab4f6e26.png">
