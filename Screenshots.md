@@ -17,8 +17,13 @@
 <img width="1257" alt="HA Metrology - More Info Box Example - Update (Dark)" src="https://user-images.githubusercontent.com/4341881/177691330-ff03bd31-1985-43a5-ac56-74c703eb7a46.png">
 <img width="1257" alt="HA Metrology - More Info Box Example - Update (Light)" src="https://user-images.githubusercontent.com/4341881/177691331-7de1aa64-9f41-463e-a063-ccfdcea7beed.png">
 <img width="1257" alt="HA Metrology - Settings Example (Light)" src="https://user-images.githubusercontent.com/4341881/177691332-3b69d8d9-d85d-4506-8e11-6404c9451d8d.png">
+
 ![Installation Instructions](https://user-images.githubusercontent.com/4341881/177691334-56654b34-b594-4f60-a606-f56ea1591397.png)
+
 ![Metro Theme Thumbnail 1](https://user-images.githubusercontent.com/4341881/177691335-311cec05-ee60-4937-a70c-d1b313609da5.png)
+
 ![Metro Theme Thumbnail 2](https://user-images.githubusercontent.com/4341881/177691336-ba4a0aa4-daff-44af-8ed5-9661367e460b.png)
+
 ![Metro Theme Thumbnail 3](https://user-images.githubusercontent.com/4341881/177691338-82039962-61a9-4b4a-a366-5ae90d932c2f.png)
+
 ![Metro Theme Thumbnail 4](https://user-images.githubusercontent.com/4341881/177691339-a91d58bf-dc01-4f1e-b35f-7478b4dafe61.png)
