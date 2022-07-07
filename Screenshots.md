@@ -8,7 +8,9 @@
 <img width="1257" alt="HA Metrology - Color Themes - Red (Light)" src="https://user-images.githubusercontent.com/4341881/177691315-0c1a4271-6109-4c99-871a-161898c72ffe.png">
 <img width="1257" alt="HA Metrology - Device Example (Dark)" src="https://user-images.githubusercontent.com/4341881/177691318-db533182-101d-466d-9252-8fff32ac3fad.png">
 <img width="1257" alt="HA Metrology - Device Example (Light)" src="https://user-images.githubusercontent.com/4341881/177691319-96d9bcf7-f1cc-44c6-8801-0686d7d8b328.png">
+
 ![HA Metrology - Metro Theme - Collage](https://user-images.githubusercontent.com/4341881/177691320-80597b03-cbac-434e-8242-7101cf80c6d0.png)
+
 <img width="376" alt="HA Metrology - Mobile Example" src="https://user-images.githubusercontent.com/4341881/177691321-4b67b37e-bd7b-43da-acbb-1a0366ee1435.png">
 <img width="1257" alt="HA Metrology - More Info Box Example - Binary Sensor (Dark)" src="https://user-images.githubusercontent.com/4341881/177691322-9b8cb693-94b1-48a6-8a2b-fe9350e31100.png">
 <img width="1256" alt="HA Metrology - More Info Box Example - Binary Sensor (Light)" src="https://user-images.githubusercontent.com/4341881/177691323-4470bda0-0946-413e-bfbd-90ebadebdd67.png">
